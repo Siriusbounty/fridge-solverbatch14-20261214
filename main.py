@@ -10,6 +10,7 @@ ENTRY = (
 
 
 def main() -> None:
+    assert len(ENTRY) <= 160, len(ENTRY)
     output = Path("/output/entry.txt")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(ENTRY + "\n", encoding="utf-8")
